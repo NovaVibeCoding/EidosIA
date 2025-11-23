@@ -1,0 +1,2 @@
+# EidosIA
+My art visualizer
